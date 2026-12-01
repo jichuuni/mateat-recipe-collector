@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MATEAT · 수집 도구 로그인</title><link rel="stylesheet" href="/styles.css"><script type="module" src="/auth.js"></script></head>
+<body><main class="login-wrap panel"><p class="eyebrow">MATEAT RECIPE STUDIO</p><h1>수집 도구 로그인</h1><p>등록한 수집 계정의 이메일과 비밀번호로 접속하세요.</p>
+<form id="passwordForm"><label for="email">이메일</label><input id="email" type="email" autocomplete="username" required><label for="password">비밀번호</label><input id="password" type="password" autocomplete="current-password" maxlength="256" required><button id="passwordLogin" class="button primary">로그인</button></form>
+<details><summary>이메일 인증번호로 로그인</summary><p>인증번호가 포함된 이메일을 받는 계정에서 이용할 수 있어요.</p><form id="loginForm"><button id="sendCode" type="button" class="button secondary">인증번호 받기</button><label for="code">이메일 인증번호</label><input id="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6,10}" required><button id="verifyCode" class="button secondary">인증번호로 로그인</button></form></details>
+<p id="authNotice" role="status" aria-live="polite">허용된 수집 담당 계정만 이용할 수 있어요.</p></main></body></html>

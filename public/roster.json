@@ -1,0 +1,3139 @@
+{
+  "source_file": "synthetic-example.json",
+  "source": "synthetic_test_fixture",
+  "source_url": "",
+  "category": "레시피",
+  "selection_year_note": "가상 예제이며 실제 메이트 선정 이력이 아닙니다.",
+  "citation_metadata": {
+    "scope": "blog_channel_cumulative",
+    "verification_status": "synthetic"
+  },
+  "rows": [
+    {
+      "id": "sample_blog_001",
+      "name": "예제 블로거 001",
+      "selected_months": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_002",
+      "name": "예제 블로거 002",
+      "selected_months": [
+        6,
+        7,
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_003",
+      "name": "예제 블로거 003",
+      "selected_months": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_004",
+      "name": "예제 블로거 004",
+      "selected_months": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_005",
+      "name": "예제 블로거 005",
+      "selected_months": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_006",
+      "name": "예제 블로거 006",
+      "selected_months": [
+        6,
+        7,
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_007",
+      "name": "예제 블로거 007",
+      "selected_months": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_008",
+      "name": "예제 블로거 008",
+      "selected_months": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_009",
+      "name": "예제 블로거 009",
+      "selected_months": [
+        6,
+        7,
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_010",
+      "name": "예제 블로거 010",
+      "selected_months": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_011",
+      "name": "예제 블로거 011",
+      "selected_months": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_012",
+      "name": "예제 블로거 012",
+      "selected_months": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_013",
+      "name": "예제 블로거 013",
+      "selected_months": [
+        6,
+        7,
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_014",
+      "name": "예제 블로거 014",
+      "selected_months": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_015",
+      "name": "예제 블로거 015",
+      "selected_months": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_016",
+      "name": "예제 블로거 016",
+      "selected_months": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_017",
+      "name": "예제 블로거 017",
+      "selected_months": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_018",
+      "name": "예제 블로거 018",
+      "selected_months": [
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_019",
+      "name": "예제 블로거 019",
+      "selected_months": [
+        6,
+        7,
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_020",
+      "name": "예제 블로거 020",
+      "selected_months": [
+        6,
+        7,
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_021",
+      "name": "예제 블로거 021",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_022",
+      "name": "예제 블로거 022",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_023",
+      "name": "예제 블로거 023",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_024",
+      "name": "예제 블로거 024",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_025",
+      "name": "예제 블로거 025",
+      "selected_months": [
+        7,
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_026",
+      "name": "예제 블로거 026",
+      "selected_months": [
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_027",
+      "name": "예제 블로거 027",
+      "selected_months": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_028",
+      "name": "예제 블로거 028",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_029",
+      "name": "예제 블로거 029",
+      "selected_months": [
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_030",
+      "name": "예제 블로거 030",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_031",
+      "name": "예제 블로거 031",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_032",
+      "name": "예제 블로거 032",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_033",
+      "name": "예제 블로거 033",
+      "selected_months": [
+        7,
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_034",
+      "name": "예제 블로거 034",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_035",
+      "name": "예제 블로거 035",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_036",
+      "name": "예제 블로거 036",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_037",
+      "name": "예제 블로거 037",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_038",
+      "name": "예제 블로거 038",
+      "selected_months": [
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_039",
+      "name": "예제 블로거 039",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_040",
+      "name": "예제 블로거 040",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_041",
+      "name": "예제 블로거 041",
+      "selected_months": [
+        7,
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_042",
+      "name": "예제 블로거 042",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_043",
+      "name": "예제 블로거 043",
+      "selected_months": [
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_044",
+      "name": "예제 블로거 044",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_045",
+      "name": "예제 블로거 045",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_046",
+      "name": "예제 블로거 046",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_047",
+      "name": "예제 블로거 047",
+      "selected_months": [
+        7,
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_048",
+      "name": "예제 블로거 048",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_049",
+      "name": "예제 블로거 049",
+      "selected_months": [
+        7,
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_050",
+      "name": "예제 블로거 050",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_051",
+      "name": "예제 블로거 051",
+      "selected_months": [
+        7,
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_052",
+      "name": "예제 블로거 052",
+      "selected_months": [
+        7,
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_053",
+      "name": "예제 블로거 053",
+      "selected_months": [
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_054",
+      "name": "예제 블로거 054",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_055",
+      "name": "예제 블로거 055",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_056",
+      "name": "예제 블로거 056",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_057",
+      "name": "예제 블로거 057",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_058",
+      "name": "예제 블로거 058",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_059",
+      "name": "예제 블로거 059",
+      "selected_months": [
+        7,
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_060",
+      "name": "예제 블로거 060",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_061",
+      "name": "예제 블로거 061",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_062",
+      "name": "예제 블로거 062",
+      "selected_months": [
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_063",
+      "name": "예제 블로거 063",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_064",
+      "name": "예제 블로거 064",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_065",
+      "name": "예제 블로거 065",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_066",
+      "name": "예제 블로거 066",
+      "selected_months": [
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_067",
+      "name": "예제 블로거 067",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_068",
+      "name": "예제 블로거 068",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_069",
+      "name": "예제 블로거 069",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_070",
+      "name": "예제 블로거 070",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_071",
+      "name": "예제 블로거 071",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_072",
+      "name": "예제 블로거 072",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_073",
+      "name": "예제 블로거 073",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_074",
+      "name": "예제 블로거 074",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_075",
+      "name": "예제 블로거 075",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_076",
+      "name": "예제 블로거 076",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_077",
+      "name": "예제 블로거 077",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_078",
+      "name": "예제 블로거 078",
+      "selected_months": [
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_079",
+      "name": "예제 블로거 079",
+      "selected_months": [
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_080",
+      "name": "예제 블로거 080",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_081",
+      "name": "예제 블로거 081",
+      "selected_months": [
+        7,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_082",
+      "name": "예제 블로거 082",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_083",
+      "name": "예제 블로거 083",
+      "selected_months": [
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_084",
+      "name": "예제 블로거 084",
+      "selected_months": [
+        7,
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_085",
+      "name": "예제 블로거 085",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_086",
+      "name": "예제 블로거 086",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_087",
+      "name": "예제 블로거 087",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_088",
+      "name": "예제 블로거 088",
+      "selected_months": [
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_089",
+      "name": "예제 블로거 089",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_090",
+      "name": "예제 블로거 090",
+      "selected_months": [
+        8,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_091",
+      "name": "예제 블로거 091",
+      "selected_months": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_092",
+      "name": "예제 블로거 092",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_093",
+      "name": "예제 블로거 093",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_094",
+      "name": "예제 블로거 094",
+      "selected_months": [
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_095",
+      "name": "예제 블로거 095",
+      "selected_months": [
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_096",
+      "name": "예제 블로거 096",
+      "selected_months": [
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_097",
+      "name": "예제 블로거 097",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_098",
+      "name": "예제 블로거 098",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_099",
+      "name": "예제 블로거 099",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_100",
+      "name": "예제 블로거 100",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_101",
+      "name": "예제 블로거 101",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_102",
+      "name": "예제 블로거 102",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_103",
+      "name": "예제 블로거 103",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_104",
+      "name": "예제 블로거 104",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_105",
+      "name": "예제 블로거 105",
+      "selected_months": [
+        8,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_106",
+      "name": "예제 블로거 106",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_107",
+      "name": "예제 블로거 107",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_108",
+      "name": "예제 블로거 108",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_109",
+      "name": "예제 블로거 109",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_110",
+      "name": "예제 블로거 110",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_111",
+      "name": "예제 블로거 111",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_112",
+      "name": "예제 블로거 112",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_113",
+      "name": "예제 블로거 113",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_114",
+      "name": "예제 블로거 114",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_115",
+      "name": "예제 블로거 115",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_116",
+      "name": "예제 블로거 116",
+      "selected_months": [
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_117",
+      "name": "예제 블로거 117",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_118",
+      "name": "예제 블로거 118",
+      "selected_months": [
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_119",
+      "name": "예제 블로거 119",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_120",
+      "name": "예제 블로거 120",
+      "selected_months": [
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_121",
+      "name": "예제 블로거 121",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_122",
+      "name": "예제 블로거 122",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_123",
+      "name": "예제 블로거 123",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_124",
+      "name": "예제 블로거 124",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_125",
+      "name": "예제 블로거 125",
+      "selected_months": [
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_126",
+      "name": "예제 블로거 126",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_127",
+      "name": "예제 블로거 127",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_128",
+      "name": "예제 블로거 128",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_129",
+      "name": "예제 블로거 129",
+      "selected_months": [
+        8,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_130",
+      "name": "예제 블로거 130",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_131",
+      "name": "예제 블로거 131",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_132",
+      "name": "예제 블로거 132",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_133",
+      "name": "예제 블로거 133",
+      "selected_months": [
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_134",
+      "name": "예제 블로거 134",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_135",
+      "name": "예제 블로거 135",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_136",
+      "name": "예제 블로거 136",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_137",
+      "name": "예제 블로거 137",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_138",
+      "name": "예제 블로거 138",
+      "selected_months": [
+        8,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_139",
+      "name": "예제 블로거 139",
+      "selected_months": [
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_140",
+      "name": "예제 블로거 140",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_141",
+      "name": "예제 블로거 141",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_142",
+      "name": "예제 블로거 142",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_143",
+      "name": "예제 블로거 143",
+      "selected_months": [
+        8,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_144",
+      "name": "예제 블로거 144",
+      "selected_months": [
+        8,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_145",
+      "name": "예제 블로거 145",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_146",
+      "name": "예제 블로거 146",
+      "selected_months": [
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_147",
+      "name": "예제 블로거 147",
+      "selected_months": [
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_148",
+      "name": "예제 블로거 148",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_149",
+      "name": "예제 블로거 149",
+      "selected_months": [
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_150",
+      "name": "예제 블로거 150",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_151",
+      "name": "예제 블로거 151",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_152",
+      "name": "예제 블로거 152",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_153",
+      "name": "예제 블로거 153",
+      "selected_months": [
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_154",
+      "name": "예제 블로거 154",
+      "selected_months": [
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_155",
+      "name": "예제 블로거 155",
+      "selected_months": [
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_156",
+      "name": "예제 블로거 156",
+      "selected_months": [
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_157",
+      "name": "예제 블로거 157",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_158",
+      "name": "예제 블로거 158",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_159",
+      "name": "예제 블로거 159",
+      "selected_months": [
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_160",
+      "name": "예제 블로거 160",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_161",
+      "name": "예제 블로거 161",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_162",
+      "name": "예제 블로거 162",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_163",
+      "name": "예제 블로거 163",
+      "selected_months": [
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_164",
+      "name": "예제 블로거 164",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_author",
+      "name": "예제 블로거 165",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_166",
+      "name": "예제 블로거 166",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_167",
+      "name": "예제 블로거 167",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_168",
+      "name": "예제 블로거 168",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_169",
+      "name": "예제 블로거 169",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_170",
+      "name": "예제 블로거 170",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_171",
+      "name": "예제 블로거 171",
+      "selected_months": [
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_172",
+      "name": "예제 블로거 172",
+      "selected_months": [
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_173",
+      "name": "예제 블로거 173",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_174",
+      "name": "예제 블로거 174",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_175",
+      "name": "예제 블로거 175",
+      "selected_months": [
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_176",
+      "name": "예제 블로거 176",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_177",
+      "name": "예제 블로거 177",
+      "selected_months": [
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_178",
+      "name": "예제 블로거 178",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_179",
+      "name": "예제 블로거 179",
+      "selected_months": [
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_180",
+      "name": "예제 블로거 180",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_181",
+      "name": "예제 블로거 181",
+      "selected_months": [
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_182",
+      "name": "예제 블로거 182",
+      "selected_months": [
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_183",
+      "name": "예제 블로거 183",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_184",
+      "name": "예제 블로거 184",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_185",
+      "name": "예제 블로거 185",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_186",
+      "name": "예제 블로거 186",
+      "selected_months": [
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_187",
+      "name": "예제 블로거 187",
+      "selected_months": [
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_188",
+      "name": "예제 블로거 188",
+      "selected_months": [
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_189",
+      "name": "예제 블로거 189",
+      "selected_months": [
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_190",
+      "name": "예제 블로거 190",
+      "selected_months": [
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_191",
+      "name": "예제 블로거 191",
+      "selected_months": [
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_192",
+      "name": "예제 블로거 192",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_193",
+      "name": "예제 블로거 193",
+      "selected_months": [
+        8,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_194",
+      "name": "예제 블로거 194",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_195",
+      "name": "예제 블로거 195",
+      "selected_months": [
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_196",
+      "name": "예제 블로거 196",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_197",
+      "name": "예제 블로거 197",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_198",
+      "name": "예제 블로거 198",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_199",
+      "name": "예제 블로거 199",
+      "selected_months": [
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_200",
+      "name": "예제 블로거 200",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_201",
+      "name": "예제 블로거 201",
+      "selected_months": [
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_202",
+      "name": "예제 블로거 202",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_203",
+      "name": "예제 블로거 203",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_204",
+      "name": "예제 블로거 204",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_205",
+      "name": "예제 블로거 205",
+      "selected_months": [
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_206",
+      "name": "예제 블로거 206",
+      "selected_months": [
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_207",
+      "name": "예제 블로거 207",
+      "selected_months": [
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_208",
+      "name": "예제 블로거 208",
+      "selected_months": [
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_209",
+      "name": "예제 블로거 209",
+      "selected_months": [
+        8,
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_210",
+      "name": "예제 블로거 210",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_211",
+      "name": "예제 블로거 211",
+      "selected_months": [
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_212",
+      "name": "예제 블로거 212",
+      "selected_months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_213",
+      "name": "예제 블로거 213",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_214",
+      "name": "예제 블로거 214",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_215",
+      "name": "예제 블로거 215",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_216",
+      "name": "예제 블로거 216",
+      "selected_months": [
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_217",
+      "name": "예제 블로거 217",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_218",
+      "name": "예제 블로거 218",
+      "selected_months": [
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_219",
+      "name": "예제 블로거 219",
+      "selected_months": [
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_220",
+      "name": "예제 블로거 220",
+      "selected_months": [
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_221",
+      "name": "예제 블로거 221",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_222",
+      "name": "예제 블로거 222",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_223",
+      "name": "예제 블로거 223",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_224",
+      "name": "예제 블로거 224",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_225",
+      "name": "예제 블로거 225",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_226",
+      "name": "예제 블로거 226",
+      "selected_months": [
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_227",
+      "name": "예제 블로거 227",
+      "selected_months": [
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_228",
+      "name": "예제 블로거 228",
+      "selected_months": [
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_229",
+      "name": "예제 블로거 229",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_230",
+      "name": "예제 블로거 230",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_231",
+      "name": "예제 블로거 231",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_232",
+      "name": "예제 블로거 232",
+      "selected_months": [
+        9,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_233",
+      "name": "예제 블로거 233",
+      "selected_months": [
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_234",
+      "name": "예제 블로거 234",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_235",
+      "name": "예제 블로거 235",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_236",
+      "name": "예제 블로거 236",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_237",
+      "name": "예제 블로거 237",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_238",
+      "name": "예제 블로거 238",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_239",
+      "name": "예제 블로거 239",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_240",
+      "name": "예제 블로거 240",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_241",
+      "name": "예제 블로거 241",
+      "selected_months": [
+        9,
+        10,
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_242",
+      "name": "예제 블로거 242",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_243",
+      "name": "예제 블로거 243",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_244",
+      "name": "예제 블로거 244",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_245",
+      "name": "예제 블로거 245",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_246",
+      "name": "예제 블로거 246",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_247",
+      "name": "예제 블로거 247",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_248",
+      "name": "예제 블로거 248",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_249",
+      "name": "예제 블로거 249",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_250",
+      "name": "예제 블로거 250",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_251",
+      "name": "예제 블로거 251",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_252",
+      "name": "예제 블로거 252",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_253",
+      "name": "예제 블로거 253",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    },
+    {
+      "id": "sample_blog_254",
+      "name": "예제 블로거 254",
+      "selected_months": [
+        11
+      ],
+      "selection_year": null,
+      "ai_briefing_citation_count": 0,
+      "ai_briefing_citation_count_raw": "0"
+    }
+  ]
+}

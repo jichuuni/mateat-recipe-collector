@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MATEAT · 보류·오류 글 확인</title><link rel="stylesheet" href="/styles.css"><script type="module" src="/issues.js"></script></head>
+<body><main class="app issue-page"><header><h1>보류·오류 글 확인</h1><a href="/collector">수집 화면으로</a></header>
+<p>현재 로그인한 계정이 만든 작업 전체에서 확인할 기록을 모았어요. 공용 계정으로 시작한 자동 수집은 같은 공용 계정으로 확인하세요.</p>
+<p>작업별 기록을 표시하므로 같은 글이 여러 번 나올 수 있어요. 과거 오류 뒤에 재추출이 성공했을 수도 있으니 원문·추출 상세도 확인하세요. 조회만으로 재추출·승인·제외 상태는 바뀌지 않아요.</p>
+<section class="panel issue-controls"><label for="category">확인할 유형</label><select id="category"><option value="all">전체</option><option value="hold">사전 보류</option><option value="exclude">사전 제외</option><option value="invalid">출력 형식 오류</option><option value="failed">처리 실패</option></select>
+<label for="query">블로거·제목·링크·담당자 검색</label><input id="query" maxlength="80" placeholder="예: 블로그 ID 또는 요리 이름"><button id="search" class="button primary" type="button">검색·새로고침</button><p id="counts" role="status"></p></section>
+<p id="message" role="status" aria-live="polite"></p><div id="records"></div>
+<nav class="issue-pagination" aria-label="기록 페이지"><button id="previous" class="button secondary" type="button" disabled>이전</button><span id="pageInfo"></span><button id="next" class="button secondary" type="button" disabled>다음</button></nav>
+</main></body></html>

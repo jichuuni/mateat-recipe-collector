@@ -1,0 +1,6 @@
+const $=id=>document.getElementById(id);
+fetch('/api/auth/session').then(async r=>{if(r.status===503)$('authNotice').textContent=(await r.json()).error;}).catch(()=>{$('authNotice').textContent='로그인 서버 연결을 확인해 주세요.';});
+async function send(path,data){const r=await fetch('/api/auth/'+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});const result=await r.json();if(!r.ok)throw Error(result.error||'인증 실패');return result;}
+$('sendCode').onclick=async()=>{if(!$('email').reportValidity())return;const b=$('sendCode');b.disabled=true;try{await send('otp',{email:$('email').value});$('authNotice').textContent='이메일의 인증번호를 입력해 주세요.';}catch(e){$('authNotice').textContent=e.message;}finally{b.disabled=false;}};
+$('loginForm').onsubmit=async e=>{e.preventDefault();if(!$('email').reportValidity())return;const b=$('verifyCode');b.disabled=true;try{await send('verify',{email:$('email').value,token:$('code').value});location.assign('/');}catch(e){$('authNotice').textContent=e.message;}finally{b.disabled=false;}};
+$('passwordForm').onsubmit=async e=>{e.preventDefault();const b=$('passwordLogin');b.disabled=true;try{await send('password',{email:$('email').value,password:$('password').value});$('password').value='';location.assign('/');}catch(e){$('authNotice').textContent=e.message;}finally{$('password').value='';b.disabled=false;}};

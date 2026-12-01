@@ -1,0 +1,15 @@
+import {readFile,writeFile,mkdir,copyFile} from 'node:fs/promises';
+const assets={};
+for(const [path,file,type] of [['/','public/index.html','text/html;charset=utf-8'],['/app.js','public/app.js','text/javascript;charset=utf-8'],['/blog-ui.js','public/blog-ui.js','text/javascript;charset=utf-8'],['/blog.js','src/blog.js','text/javascript;charset=utf-8'],['/core.js','src/core.js','text/javascript;charset=utf-8'],['/styles.css','public/styles.css','text/css;charset=utf-8'],['/reference.json','public/reference.json','application/json;charset=utf-8']])assets[path]={body:await readFile(file,'utf8'),type};
+const core=(await readFile('src/core.js','utf8')).replaceAll(/^export /gm,'');
+assets['/assessment.js']={body:await readFile('src/assessment.js','utf8'),type:'text/javascript;charset=utf-8'};
+const blog=(await readFile('src/blog.js','utf8')).replaceAll(/^export /gm,'');
+for(const [path,file,type] of [['/scope.js','src/scope.js','text/javascript;charset=utf-8'],['/roster.json','public/roster.json','application/json;charset=utf-8']])assets[path]={body:await readFile(file,'utf8'),type};
+const scope=(await readFile('src/scope.js','utf8')).replace(/^import .*\n/gm,'').replaceAll(/^export /gm,'');
+const models=(await readFile('src/models.js','utf8')).replaceAll(/^export /gm,'');
+const auth=(await readFile('src/auth.js','utf8')).replaceAll(/^export /gm,'');
+const handler=(await readFile('src/direct-worker.js','utf8')).replace(/^import .*\n/gm,'').replaceAll(/^export /gm,'');
+for(const [path,file,type]of[['/login.html','public/login.html','text/html;charset=utf-8'],['/auth.js','public/auth.js','text/javascript;charset=utf-8']])assets[path]={body:await readFile(file,'utf8'),type};
+await mkdir('dist/server',{recursive:true});await mkdir('dist/.openai',{recursive:true});
+await writeFile('dist/server/index.js',core+'\n'+blog+'\n'+scope+'\n'+models+'\n'+auth+'\n'+handler+'\nconst assets='+JSON.stringify(assets)+';\nexport default {fetch:(request,env)=>createHandler(assets,fetch,env)(request)};\n');
+await copyFile('.openai/hosting.json','dist/.openai/hosting.json');console.log('Built MATEAT batch tool');

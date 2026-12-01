@@ -1,0 +1,24 @@
+import {QueueError} from './errors.mjs';
+const UUID=/^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/i;
+const SECTIONS=['jobs','events','model_calls','invalid_extractions'];
+const LIMIT=500;
+export class LogStore{
+ constructor(store){this.store=store;this.db=store.db;}
+ async exportPage(run,user,{section=null,after=null,until=null,include_responses=false}={}){
+  const r=await this.store.own(run,user);
+  if(until&&(!/^\d{4}-\d{2}-\d{2}T/.test(until)||!Number.isFinite(Date.parse(until))||Date.parse(until)>Date.now()+60000))throw new QueueError('LOG_CURSOR','로그 기준 시각을 확인해 주세요.');
+  until=until?new Date(until).toISOString():new Date().toISOString();
+  const base={schema_version:'collector-diagnostics-1',exported_at:new Date().toISOString(),until,run:{run_id:r.run_id,date_from:r.date_from,date_to:r.date_to,status:r.status,mode:r.config.mode,assignee:r.config.assignee_label||null,counts:r.counts},secrets_included:false,source_body_included:false,model_responses_included:include_responses,snapshot_is_atomic:false};
+  if(!section){const records=(await this.db.query(`with linked as(select distinct result->>'post_id' post_id from mateat_mock.collection_jobs where run_id=$1 and result ? 'post_id') select (select count(*)::int from linked) source_posts,(select count(*)::int from mateat_mock.recipes p where p.post_id in(select post_id from linked)) recipes,(select count(*)::int from mateat_mock.recipe_ingredients i join mateat_mock.recipes p using(recipe_id) where p.post_id in(select post_id from linked)) recipe_ingredients,(select count(*)::int from mateat_mock.recipe_steps i join mateat_mock.recipes p using(recipe_id) where p.post_id in(select post_id from linked)) recipe_steps,(select count(*)::int from mateat_mock.recipe_tools i join mateat_mock.recipes p using(recipe_id) where p.post_id in(select post_id from linked)) recipe_tools,(select count(*)::int from mateat_mock.substitutions i join mateat_mock.recipes p using(recipe_id) where p.post_id in(select post_id from linked)) substitutions`,[run])).rows[0];return {...base,sections:SECTIONS,usage:await this.store.usage(user,run),current_linked_records:records,counts_are_not_run_insert_counts:true,note:'기준 시각 이전에 생성된 기록을 페이지별로 내보냅니다. 실행 중인 작업의 상태는 내려받는 동안 바뀔 수 있습니다. 연결된 자료 건수는 현재 DB 행수이며 이 작업에서 새로 만든 개수가 아닙니다.'};}
+  if(!SECTIONS.includes(section)||after&&(section==='events'?!/^\d{1,20}$/.test(after):!UUID.test(after)))throw new QueueError('LOG_CURSOR','로그 구분이나 이어받기 위치를 확인해 주세요.');
+  if(section==='events'&&after&&BigInt(after)>9223372036854775807n)throw new QueueError('LOG_CURSOR','로그 위치가 범위를 벗어났어요.');
+  let query;
+  const args=[run,until,after];
+  if(section==='jobs')query=`select job_id,kind,status,attempts,ai_started,error_code,result,created_at,updated_at,payload->>'url' source_url,payload->>'blog_id' blog_id,payload->>'post_id' post_id from mateat_mock.collection_jobs where run_id=$1 and created_at<=$2 and ($3::uuid is null or job_id>$3::uuid) order by job_id limit ${LIMIT+1}`;
+  if(section==='events')query=`select event_id::text,job_id,code,details,created_at from mateat_mock.collection_events where run_id=$1 and created_at<=$2 and ($3::bigint is null or event_id>$3::bigint) order by mateat_mock.collection_events.event_id limit ${LIMIT+1}`;
+  if(section==='model_calls')query=`select call_id,job_id,attempt_no,requested_model,response_model,status,http_status,finish_reason,error_code,prompt_tokens::text,completion_tokens::text,total_tokens::text,estimated_cost_usd::text,duration_ms,started_at,finished_at from mateat_mock.model_calls where run_id=$1 and started_at<=$2 and ($3::uuid is null or call_id>$3::uuid) order by call_id limit ${LIMIT+1}`;
+  if(section==='invalid_extractions')query=`select e.extraction_id,e.post_id,p.source_url,e.model,e.prompt_version,e.status,e.validation_errors,e.created_at${include_responses?',e.response':''} from mateat_mock.extraction_records e join mateat_mock.source_posts p using(post_id) where e.status='invalid' and e.created_at<=$2 and ($3::uuid is null or e.extraction_id>$3::uuid) and exists(select 1 from mateat_mock.collection_jobs j join mateat_mock.model_calls m using(job_id) where j.run_id=$1 and j.payload->>'post_id'=e.post_id and j.payload->>'body_hash'=e.body_hash and m.requested_model=e.model and (j.result->>'extraction_id'=e.extraction_id::text or (not(j.result ? 'extraction_id') and e.created_at between m.started_at and m.finished_at+interval '10 seconds'))) order by e.extraction_id limit ${LIMIT+1}`;
+  const found=(await this.db.query(query,args)).rows,rows=found.slice(0,LIMIT),key={jobs:'job_id',events:'event_id',model_calls:'call_id',invalid_extractions:'extraction_id'}[section];
+  return {...base,section,rows,has_more:found.length>LIMIT,next_cursor:found.length>LIMIT?String(rows.at(-1)[key]):null};
+ }
+}

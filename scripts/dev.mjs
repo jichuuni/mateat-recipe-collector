@@ -1,0 +1,10 @@
+import http from 'node:http';
+import {readFile} from 'node:fs/promises';
+import {createHandler} from '../src/worker.js';
+const assets={};for(const [path,file,type]of[['/','public/index.html','text/html'],['/app.js','public/app.js','text/javascript'],['/blog-ui.js','public/blog-ui.js','text/javascript'],['/blog.js','src/blog.js','text/javascript'],['/core.js','src/core.js','text/javascript'],['/styles.css','public/styles.css','text/css'],['/reference.json','public/reference.json','application/json']])assets[path]={body:await readFile(file,'utf8'),type};
+for(const [path,file,type]of[['/scope.js','src/scope.js','text/javascript'],['/roster.json','public/roster.json','application/json']])assets[path]={body:await readFile(file,'utf8'),type};
+assets['/assessment.js']={body:await readFile('src/assessment.js','utf8'),type:'text/javascript;charset=utf-8'};
+for(const [path,file,type]of[['/login.html','public/login.html','text/html;charset=utf-8'],['/auth.js','public/auth.js','text/javascript;charset=utf-8']])assets[path]={body:await readFile(file,'utf8'),type};
+try{process.loadEnvFile();}catch(e){if(e.code!=='ENOENT')throw e;}
+const handler=createHandler(assets,fetch,process.env);const port=Number(process.env.PORT||8037);
+http.createServer(async(req,res)=>{try{const abort=new AbortController();res.on('close',()=>{if(!res.writableEnded)abort.abort();});const url=`http://127.0.0.1:${port}${req.url}`;const chunks=[];let size=0;for await(const chunk of req){size+=chunk.length;if(size>500000){res.writeHead(413);res.end();return;}chunks.push(chunk);}const body=Buffer.concat(chunks);const request=new Request(url,{method:req.method,headers:req.headers,...(body.length?{body,duplex:'half'}:{}),signal:abort.signal});const response=await handler(request);res.writeHead(response.status,Object.fromEntries(response.headers));if(response.body){for await(const chunk of response.body)res.write(chunk);}res.end();}catch{res.writeHead(500);res.end('요청을 처리하지 못했어요.');}}).listen(port,'127.0.0.1',()=>console.log(`Local: http://127.0.0.1:${port}`));
